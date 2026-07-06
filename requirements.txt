@@ -1,0 +1,4 @@
+anthropic>=0.40.0
+# Optional — only needed for the matching input type:
+pypdf>=4.0.0      # PDF input
+requests>=2.31.0  # URL input

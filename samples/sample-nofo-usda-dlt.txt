@@ -1,0 +1,84 @@
+ILLUSTRATIVE NOFO EXCERPT — FOR TOOL DEMONSTRATION
+Parameters reflect the USDA Distance Learning and Telemedicine (DLT) Grant Program
+(Assistance Listing 10.855), condensed from the program's publicly documented terms.
+Figures track a recent DLT funding cycle. Always verify against the live Notice of
+Funding Opportunity on Grants.gov before relying on any figure.
+====================================================================================
+
+UNITED STATES DEPARTMENT OF AGRICULTURE
+Rural Development — Rural Utilities Service (RUS)
+
+NOTICE OF FUNDING OPPORTUNITY
+Distance Learning and Telemedicine (DLT) Grant Program
+Assistance Listing Number: 10.855
+
+I. PROGRAM DESCRIPTION
+The Distance Learning and Telemedicine (DLT) Grant Program helps rural communities
+use advanced telecommunications technology to connect to each other and to the
+world, overcoming the effects of remoteness and low population density. The program
+provides financial assistance to fund end-user equipment and related capacity that
+delivers education and health care benefits to people living in rural areas. Grant
+funds support audio, video, and interactive video equipment; broadband facilities
+that support distance learning or telemedicine; computer hardware, network
+components, and software; and acquisition of instructional programming.
+
+II. AWARD INFORMATION
+Total program funding for this cycle is approximately $60,000,000.
+Minimum grant award (award floor): $50,000.
+Maximum grant award (award ceiling): $1,000,000.
+The agency anticipates making approximately 100 to 150 awards.
+Period of performance: up to three (3) years from the date of the award.
+
+III. COST SHARING / MATCHING
+A minimum 15% non-federal cost share (matching contribution) is REQUIRED. Matching
+funds must be provided from non-federal sources and may not include any other federal
+grant funds. In-kind contributions of new equipment may count toward the match at
+documented fair-market value. Applicants who do not demonstrate the full 15% match at
+the time of application will be deemed ineligible.
+
+IV. ELIGIBILITY
+Eligible applicants include most entities that will provide distance learning or
+telemedicine services to rural residents through the facilities and equipment funded
+by the grant, including: incorporated organizations; state and local units of
+government; federally recognized Tribes; nonprofit and for-profit organizations; and
+consortia of eligible entities. Individuals are NOT eligible to apply. The applicant
+need not itself be located in a rural area, but 100% of the end-user sites receiving
+service (other than the hub) must be in eligible rural areas.
+
+Geographic restriction: End-user sites must be located in RURAL areas — generally
+communities with a population of 20,000 or fewer that are not part of an urbanized
+area adjacent to a city of 50,000 or more. Rural eligibility is determined using the
+program's official area eligibility map.
+
+V. APPLICATION DEADLINE AND SUBMISSION
+Applications must be received through Grants.gov no later than 11:59 p.m. Eastern Time
+on the published closing date for this cycle (a single annual window; applications
+received after the deadline will not be considered). Prospective applicants are
+strongly encouraged to begin SAM.gov and Grants.gov registration at least four (4)
+weeks in advance, as registration and Unique Entity ID (UEI) validation can take
+several weeks and is required before submission.
+
+VI. REQUIRED FORMS AND ATTACHMENTS
+- Active SAM.gov registration and valid Unique Entity ID (UEI)
+- Active Grants.gov registration
+- SF-424, Application for Federal Assistance
+- SF-424C, Budget Information (Construction) or SF-424A as applicable
+- Project narrative addressing all scoring criteria
+- Scoring worksheet
+- Detailed budget and budget justification
+- Evidence of matching funds (letters of commitment)
+- Rural area eligibility documentation for each end-user site
+- Certifications regarding lobbying, debarment, and drug-free workplace
+
+VII. APPLICATION REVIEW — SCORING CRITERIA (up to 115 points including bonus)
+Applications are scored competitively on the following factors:
+- Rurality of the service area (higher points for more remote/rural sites): 45 points
+- Economic need of the service area (based on income/poverty data): 35 points
+- Need for services and benefits of the project: 15 points
+- Cost-effectiveness and financial feasibility: 10 points
+- Innovativeness of the proposed project: 10 points
+Bonus: Special consideration points may be awarded for projects serving areas of
+persistent poverty or substantially underserved trust areas.
+
+VIII. AGENCY CONTACT
+General Field Representatives, USDA Rural Development, Rural Utilities Service.
